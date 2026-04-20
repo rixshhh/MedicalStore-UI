@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+.App {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #1c1917;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 1.5rem 0;
+  overflow-y: auto;
+}
+
+.main-content {
+  margin-left: 240px;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+.stat-card {
+  transition:
+    transform 0.2s ease-out,
+    box-shadow 0.2s ease-out;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.table-row {
+  transition: background-color 0.2s ease-out;
+}
+
+.table-row:hover {
+  background-color: rgba(120, 113, 108, 0.05);
+}
+
+.btn-transition {
+  transition:
+    background-color 0.2s ease-out,
+    transform 0.1s ease-out;
+}
+
+.btn-transition:active {
+  transform: scale(0.98);
+}
